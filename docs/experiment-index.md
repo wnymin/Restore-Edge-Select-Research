@@ -8,7 +8,7 @@
 - **第三阶段 CPU 对照：** [动态状态干预、门控与留出回放](archive/cpu-studies/dynamic-cpu.md)。
 - **CPU 最新增量与离线验收：** [成果入口](archive/cpu-studies/dynamic-cpu-latest.md)。可先运行 `python -m scripts.validation.check_dynamic_cpu_delivery`，无需网络或原始公开轨迹。
 
-本轮连续研究已合并为[有限暂存容量下的前缀恢复边界选择](dynamic-gpu-lookahead-report.md)。报告统一列出结论、证据、适用边界与后续方向，第 6 节索引各轮详细推导和复现命令。
+早期前瞻研究已合并为[有限暂存容量下的前缀恢复边界选择](dynamic-gpu-lookahead-report.md)。报告统一列出结论、证据、适用边界与后续方向，第 6 节索引各轮详细推导和复现命令。
 
 前瞻算法的分轮输入、反例和复现命令集中在[主报告第 6 节](dynamic-gpu-lookahead-report.md#6-合并与复现索引)和[证据附录](archive/gpu-studies/dynamic-gpu-lookahead-appendices.md)。
 
@@ -23,6 +23,14 @@ R08 的跨模型、跨容量和原生成本留出见[结果及复核命令](r08-
 R09 研究 CPU 选点时间与质量、预取及 GPU 关键路径余量和预设预算；见[实验与统计设计](r09-decision-time-budget-plan.md)及[实证、数据与复核命令](r09-decision-time-budget-results.md#结论与复核入口)。
 
 R10 的本机接口、机制、预填充和流式服务留出见[本地验收](r10-local-acceptance.md)。使用[归档复算入口](r10-real-execution-experiment-plan.md#6-主实验复跑与归档复算)核对正式结果，所需的冻结输入包存于本机忽略目录。
+
+R11 代码会话的轨迹准备与外推见[轨迹说明](r11-coding-agent-recovery.md)。
+
+R12 结题可先运行 `python -m scripts.validation.check_r12_delivery` 离线复核。另见[逐页证据与后继对照](../defense/README.md)、[离线界](r12-balance-bounds.md)与[预取机会](r12-coverage-check.md)。
+
+R12-CPU-03 至 06、ANA-03：[双因素实验、预取对照及复算](r12-balance-results.md) · [交互图表](r12-balance.html)。
+
+R12 百炼与 Weka 的 [1× 等时补测和复算](r12-weka-ssd.md#等时补测复算)。Weka 原始 SSD 扫描、串行对照及离线枚举见[结果及复算](r12-weka-ssd.md#复算)。
 
 R11 的代码 Agent 工具循环、Weka 父子代理原始时序回放与长前缀 GPU 配对见[结果及复算](r11-coding-agent-recovery.md#复算)。
 

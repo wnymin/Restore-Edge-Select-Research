@@ -1,0 +1,104 @@
+{
+  "meta": [
+    "hold",
+    "qwen_traceB_blksz_16.jsonl",
+    440,
+    "4k",
+    "",
+    0
+  ],
+  "frame": 180,
+  "g": 1,
+  "k": 16,
+  "index": 75,
+  "request": "333",
+  "unit": "ms relative to first prefetch of 333",
+  "requests": 93,
+  "head": 61.35071666666666,
+  "middle": 207.07108046875,
+  "W": 268.4217971354167,
+  "D": 170.876044921875,
+  "M": 247.64129598393578,
+  "deep": [
+    {
+      "id": "330",
+      "point": 0,
+      "dependencies": [],
+      "start_compute": 0.0,
+      "completion": 64.70017856632984,
+      "head_wait": 0.0
+    },
+    {
+      "id": "332",
+      "point": 0,
+      "dependencies": [],
+      "start_compute": 64.70017856632984,
+      "completion": 281.56145503373807,
+      "head_wait": 0.0
+    },
+    {
+      "id": "333",
+      "point": 512,
+      "dependencies": [
+        "kv-78",
+        "state-78"
+      ],
+      "start_compute": 281.56145503373807,
+      "completion": 703.4860074633094,
+      "head_wait": 0.0
+    }
+  ],
+  "shallow": [
+    {
+      "id": "330",
+      "point": 0,
+      "dependencies": [],
+      "start_compute": 0.0,
+      "completion": 61.35071666666666,
+      "head_wait": 0.0
+    },
+    {
+      "id": "332",
+      "point": 0,
+      "dependencies": [],
+      "start_compute": 61.35071666666666,
+      "completion": 268.4217971354167,
+      "head_wait": 0.0
+    },
+    {
+      "id": "333",
+      "point": 0,
+      "dependencies": [],
+      "start_compute": 268.4217971354167,
+      "completion": 861.2223944868631,
+      "head_wait": 0.0
+    }
+  ],
+  "prefetch": [
+    {
+      "obj": "kv-78",
+      "path": "ram_to_device",
+      "start": 0.0,
+      "end": 1.8399385381526105
+    },
+    {
+      "obj": "state-78",
+      "path": "ssd_to_device",
+      "start": 1.8399385381526105,
+      "end": 270.29429453815266
+    }
+  ],
+  "overlap_middle": 205.59411597182282,
+  "target_gain": 157.73638702355368,
+  "prior_delay": 13.139657898321389,
+  "overlap_slowdown": {
+    "ram_to_device": {
+      "compute": "1.24",
+      "transfer": "1.36"
+    },
+    "ssd_to_device": {
+      "compute": "1.05",
+      "transfer": "1.09"
+    }
+  }
+}

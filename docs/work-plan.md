@@ -2,6 +2,8 @@
 
 ## 阶段台账
 
+2026-12-22，R12 存算成本与恢复选点完成课程结题归档。[最终答辩与证据](../defense/README.md)覆盖主网格、离线界、有效预取机会与后继对照。各阶段验收范围沿用原记录。连续批处理、多卡并行和线上净收益仍未验证。
+
 | 阶段 | 主题 | 状态 | 计划与验收入口 |
 | --- | --- | --- | --- |
 | `R01` | 动态因素辨别与在线选点对照 | 历史计划；CPU B1–B3 已验收，GPU 按分线证据记录，不标整轮已验收 | [R01 双人分工](#r01) · [CPU 验收](dynamic-cpu-completion.md) · [GPU 证据汇总](archive/gpu-studies/dynamic-gpu-lookahead-appendices.md#round-gpu-findings) |
@@ -15,6 +17,7 @@
 | `R09` | 恢复边界的选点时间、质量与预算 | 2026-11-25 已结项；单次并行余量存在，但正预算未过留出，预设 0 ms 额外搜索；不改默认策略 | [计划与分工](r09-decision-time-budget-plan.md) · [结果与验收](r09-decision-time-budget-results.md) |
 | `R10` | `entry-replay` 的真实执行与服务收益验证 | 2026-11-26（JST）本机范围验收。60 对预填充主实验的正收益未达门槛，主实验及可比较的 23 对单槽服务均无选点差异。连续合批策略性能未覆盖，A100／V100 未执行 | [实验方案与分工](r10-real-execution-experiment-plan.md) · [验收、证据及未覆盖项](r10-local-acceptance.md) · [R10-ANA-01 自然负载分析](r10-natural-workload.md) |
 | `R11` | 代码 Agent 的工具循环与混合缓存恢复边界 | 2026-11-27 完成当前范围审查。真实到达回放零前瞻改选，完成长上下文续算配对，论文主线判据未通过 | [计划、分工与结果](r11-coding-agent-recovery.md) |
+| `R12` | 百炼与 Weka 的存算成本、预取机会与恢复选点 | 2026-12-15 完成 CPU 回放、计算成本归一化及等时补测。以 512 token 计算为参照，1× 下百炼改选 602/7,488，Weka 6/684；未实测服务提速 | [计划、分工与结果](r12-weka-ssd.md) · [追加存算双因素计划](r12-balance-plan.md) · [2026-12-15 CPU-03 至 06、ANA-03 已验收：相同速度比不保证选点相同](r12-balance-results.md) · [R12-ANA-04 主网格离线界](r12-balance-bounds.md) · [R12-ANA-05 有效预取机会复核](r12-coverage-check.md) |
 
 <a id="r01"></a>
 

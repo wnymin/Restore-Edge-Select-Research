@@ -1,4 +1,7 @@
 * text=auto
+*.pptx binary
+*.pdf binary
+
 *.py text eol=lf
 *.md text eol=lf
 *.json text eol=lf
@@ -32,3 +35,8 @@ scripts/gpu/experiments/r10_stage_pool.h -text whitespace=cr-at-eol
 scripts/gpu/experiments/r10_stage_pool_probe.cpp -text whitespace=cr-at-eol
 scripts/gpu/experiments/r10_two_sequence_staged_probe.cpp -text whitespace=cr-at-eol
 scripts/gpu/experiments/r10_vk_trace_abi.h -text whitespace=cr-at-eol
+
+# Preserve input bytes recorded by R12 archives.
+docs/r12-balance-plan.md -text !eol whitespace=cr-at-eol
+scripts/data/study_r12_balance.py -text !eol whitespace=cr-at-eol
+docs/evidence/local-cost-holdout-summary.csv -text !eol whitespace=cr-at-eol

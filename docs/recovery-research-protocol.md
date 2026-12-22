@@ -1,5 +1,7 @@
 # 恢复边界研究约束与无上下文接手指南
 
+> 2026-12-22 课程研究已结题。以[阶段台账](work-plan.md)和[答辩索引](../defense/README.md)为准。下文的后续研究与未决项保留为历史背景。
+
 本文整合项目中已确定的范围、模拟语义、证据口径、动态因素取舍和当前交接状态。新 agent 先读本文，再按任务查阅 `docs/simulator-baseline.md`、`docs/trace-oracle.md`、`docs/experiment-index.md`、`docs/dynamic-gpu-lookahead-report.md` 和 `docs/dynamic-cpu-completion.md`。报告保存具体参数、证据和推导；本文保存跨任务约束。历史计划不能覆盖已验收状态。
 
 ## 研究范围与固定语义

@@ -1,0 +1,3156 @@
+[
+  {
+    "factor": 4,
+    "source": "062126-row-4.json",
+    "offset": 396,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      11112.0,
+      13370.0,
+      18200.0
+    ],
+    "lengths": [
+      5184,
+      5376,
+      8768,
+      9792
+    ],
+    "local": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "entry": [
+      768,
+      768,
+      896,
+      768
+    ],
+    "serial_local": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "serial_entry": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "switches": [
+      {
+        "index": 398,
+        "before": 768,
+        "after": 896,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13370.0,
+            "end_ms": 13370.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13370.841875,
+            "end_ms": 13371.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13371.68375,
+            "end_ms": 13468.355884328359,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 213.14303358208954,
+        "compute_before_ms": 4338.975,
+        "compute_after_ms": 4258.0485,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          81.77653358208956,
+          0.0
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        768,
+        768,
+        896,
+        768
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 5,
+    "source": "062126-row-4.json",
+    "offset": 396,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      11112.0,
+      13370.0,
+      18200.0
+    ],
+    "lengths": [
+      5184,
+      5376,
+      8768,
+      9792
+    ],
+    "local": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "entry": [
+      768,
+      768,
+      896,
+      768
+    ],
+    "serial_local": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "serial_entry": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "switches": [
+      {
+        "index": 398,
+        "before": 768,
+        "after": 896,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13370.0,
+            "end_ms": 13370.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13370.841875,
+            "end_ms": 13371.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13371.68375,
+            "end_ms": 13492.523917910448,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 213.14303358208954,
+        "compute_before_ms": 4338.975,
+        "compute_after_ms": 4258.0485,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          81.77653358208956,
+          0.0
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        768,
+        768,
+        896,
+        768
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 6,
+    "source": "062126-row-4.json",
+    "offset": 396,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      11112.0,
+      13370.0,
+      18200.0
+    ],
+    "lengths": [
+      5184,
+      5376,
+      8768,
+      9792
+    ],
+    "local": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "entry": [
+      768,
+      768,
+      896,
+      768
+    ],
+    "serial_local": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "serial_entry": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "switches": [
+      {
+        "index": 398,
+        "before": 768,
+        "after": 896,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13370.0,
+            "end_ms": 13370.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13370.841875,
+            "end_ms": 13371.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13371.68375,
+            "end_ms": 13516.691951492538,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 213.14303358208954,
+        "compute_before_ms": 4338.975,
+        "compute_after_ms": 4258.0485,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          81.77653358208956,
+          0.0
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        768,
+        768,
+        896,
+        768
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 7,
+    "source": "062126-row-4.json",
+    "offset": 396,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      11112.0,
+      13370.0,
+      18200.0
+    ],
+    "lengths": [
+      5184,
+      5376,
+      8768,
+      9792
+    ],
+    "local": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "entry": [
+      768,
+      768,
+      896,
+      768
+    ],
+    "serial_local": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "serial_entry": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "switches": [
+      {
+        "index": 398,
+        "before": 768,
+        "after": 896,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13370.0,
+            "end_ms": 13370.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13370.841875,
+            "end_ms": 13371.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13371.68375,
+            "end_ms": 13540.859985074627,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 213.14303358208954,
+        "compute_before_ms": 4338.975,
+        "compute_after_ms": 4258.0485,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          81.77653358208956,
+          0.0
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        768,
+        768,
+        896,
+        768
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 8,
+    "source": "062126-row-4.json",
+    "offset": 396,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      11112.0,
+      13370.0,
+      18200.0
+    ],
+    "lengths": [
+      5184,
+      5376,
+      8768,
+      9792
+    ],
+    "local": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "entry": [
+      768,
+      768,
+      896,
+      768
+    ],
+    "serial_local": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "serial_entry": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "switches": [
+      {
+        "index": 398,
+        "before": 768,
+        "after": 896,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13370.0,
+            "end_ms": 13370.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13370.841875,
+            "end_ms": 13371.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13371.68375,
+            "end_ms": 13565.028018656716,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 213.14303358208954,
+        "compute_before_ms": 4338.975,
+        "compute_after_ms": 4258.0485,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          81.77653358208956,
+          0.0
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        768,
+        768,
+        896,
+        768
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 9,
+    "source": "062126-row-4.json",
+    "offset": 392,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      4561.0,
+      7084.0,
+      11604.0
+    ],
+    "lengths": [
+      4416,
+      8192,
+      8960,
+      9088
+    ],
+    "local": [
+      2240,
+      1792,
+      1792,
+      2240
+    ],
+    "entry": [
+      2240,
+      1792,
+      2240,
+      2240
+    ],
+    "serial_local": [
+      2240,
+      1792,
+      1792,
+      2240
+    ],
+    "serial_entry": [
+      2240,
+      1792,
+      1792,
+      2240
+    ],
+    "switches": [
+      {
+        "index": 394,
+        "before": 1792,
+        "after": 2240,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7084.0,
+            "end_ms": 7084.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7084.841875,
+            "end_ms": 7085.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7085.68375,
+            "end_ms": 7086.525625,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7086.525625,
+            "end_ms": 7087.3675,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7087.3675,
+            "end_ms": 7088.209375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7088.209375,
+            "end_ms": 7089.05125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7089.05125,
+            "end_ms": 7089.893125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7089.893125,
+            "end_ms": 7307.405427238806,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 955.6305335820896,
+        "compute_before_ms": 3895.583,
+        "compute_after_ms": 3678.919125,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          217.51390858208956,
+          114.55126492537313
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        2240,
+        1792,
+        2240,
+        2240
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 9,
+    "source": "062126-row-4.json",
+    "offset": 396,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      11112.0,
+      13370.0,
+      18200.0
+    ],
+    "lengths": [
+      5184,
+      5376,
+      8768,
+      9792
+    ],
+    "local": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "entry": [
+      768,
+      768,
+      896,
+      768
+    ],
+    "serial_local": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "serial_entry": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "switches": [
+      {
+        "index": 398,
+        "before": 768,
+        "after": 896,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13370.0,
+            "end_ms": 13370.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13370.841875,
+            "end_ms": 13371.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13371.68375,
+            "end_ms": 13589.196052238805,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 213.14303358208954,
+        "compute_before_ms": 4338.975,
+        "compute_after_ms": 4258.0485,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          75.72351492537314,
+          0.0
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        768,
+        768,
+        896,
+        768
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 10,
+    "source": "062126-row-4.json",
+    "offset": 392,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      4561.0,
+      7084.0,
+      11604.0
+    ],
+    "lengths": [
+      4416,
+      8192,
+      8960,
+      9088
+    ],
+    "local": [
+      2240,
+      1792,
+      1792,
+      2240
+    ],
+    "entry": [
+      2240,
+      1792,
+      2240,
+      2240
+    ],
+    "serial_local": [
+      2240,
+      1792,
+      1792,
+      2240
+    ],
+    "serial_entry": [
+      2240,
+      1792,
+      1792,
+      2240
+    ],
+    "switches": [
+      {
+        "index": 394,
+        "before": 1792,
+        "after": 2240,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7084.0,
+            "end_ms": 7084.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7084.841875,
+            "end_ms": 7085.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7085.68375,
+            "end_ms": 7086.525625,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7086.525625,
+            "end_ms": 7087.3675,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7087.3675,
+            "end_ms": 7088.209375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7088.209375,
+            "end_ms": 7089.05125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7089.05125,
+            "end_ms": 7089.893125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7089.893125,
+            "end_ms": 7331.573460820896,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 955.6305335820896,
+        "compute_before_ms": 3895.583,
+        "compute_after_ms": 3678.919125,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          217.51390858208956,
+          90.38323134328358
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        2240,
+        1792,
+        2240,
+        2240
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 10,
+    "source": "062126-row-4.json",
+    "offset": 396,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      11112.0,
+      13370.0,
+      18200.0
+    ],
+    "lengths": [
+      5184,
+      5376,
+      8768,
+      9792
+    ],
+    "local": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "entry": [
+      768,
+      768,
+      896,
+      768
+    ],
+    "serial_local": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "serial_entry": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "switches": [
+      {
+        "index": 398,
+        "before": 768,
+        "after": 896,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13370.0,
+            "end_ms": 13370.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13370.841875,
+            "end_ms": 13371.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13371.68375,
+            "end_ms": 13613.364085820895,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 213.14303358208954,
+        "compute_before_ms": 4338.975,
+        "compute_after_ms": 4258.0485,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          51.55548134328358,
+          0.0
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        768,
+        768,
+        896,
+        768
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 11,
+    "source": "062126-row-4.json",
+    "offset": 392,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      4561.0,
+      7084.0,
+      11604.0
+    ],
+    "lengths": [
+      4416,
+      8192,
+      8960,
+      9088
+    ],
+    "local": [
+      1792,
+      1792,
+      1792,
+      1792
+    ],
+    "entry": [
+      1792,
+      1792,
+      2240,
+      2240
+    ],
+    "serial_local": [
+      1792,
+      1792,
+      1792,
+      1792
+    ],
+    "serial_entry": [
+      1792,
+      1792,
+      1792,
+      1792
+    ],
+    "switches": [
+      {
+        "index": 394,
+        "before": 1792,
+        "after": 2240,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7084.0,
+            "end_ms": 7084.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7084.841875,
+            "end_ms": 7085.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7085.68375,
+            "end_ms": 7086.525625,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7086.525625,
+            "end_ms": 7087.3675,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7087.3675,
+            "end_ms": 7088.209375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7088.209375,
+            "end_ms": 7089.05125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7089.05125,
+            "end_ms": 7089.893125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7089.893125,
+            "end_ms": 7355.741494402985,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 955.6305335820896,
+        "compute_before_ms": 3895.583,
+        "compute_after_ms": 3678.919125,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          217.51390858208956,
+          217.51390858208956
+        ]
+      },
+      {
+        "index": 395,
+        "before": 1792,
+        "after": 2240,
+        "transfers": [
+          {
+            "path": "ssd_to_device",
+            "request": "3",
+            "mode": "prefetch",
+            "start_ms": 11604.0,
+            "end_ms": 11869.848369402986,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 114.54965858208955,
+        "compute_before_ms": 3981.7725,
+        "compute_after_ms": 3733.443125,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          0.0,
+          249.17940858208956
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        1792,
+        1792,
+        2240,
+        2240
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 11,
+    "source": "062126-row-4.json",
+    "offset": 396,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      11112.0,
+      13370.0,
+      18200.0
+    ],
+    "lengths": [
+      5184,
+      5376,
+      8768,
+      9792
+    ],
+    "local": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "entry": [
+      768,
+      768,
+      896,
+      768
+    ],
+    "serial_local": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "serial_entry": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "switches": [
+      {
+        "index": 398,
+        "before": 768,
+        "after": 896,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13370.0,
+            "end_ms": 13370.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13370.841875,
+            "end_ms": 13371.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13371.68375,
+            "end_ms": 13637.532119402986,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 213.14303358208954,
+        "compute_before_ms": 4338.975,
+        "compute_after_ms": 4258.0485,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          27.38744776119403,
+          0.0
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        768,
+        768,
+        896,
+        768
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 11,
+    "source": "062126-row-6.json",
+    "offset": 512,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      3588.0,
+      6556.0,
+      10867.0
+    ],
+    "lengths": [
+      7360,
+      8832,
+      10048,
+      10176
+    ],
+    "local": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "entry": [
+      512,
+      1024,
+      1024,
+      1024
+    ],
+    "serial_local": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "serial_entry": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "switches": [
+      {
+        "index": 513,
+        "before": 512,
+        "after": 1024,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3588.0,
+            "end_ms": 3588.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3588.841875,
+            "end_ms": 3589.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3589.68375,
+            "end_ms": 3590.525625,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3590.525625,
+            "end_ms": 3591.3675,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3591.3675,
+            "end_ms": 3592.209375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3592.209375,
+            "end_ms": 3593.05125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3593.05125,
+            "end_ms": 3593.893125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3593.893125,
+            "end_ms": 3594.735,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3594.735,
+            "end_ms": 3860.583369402985,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 104.86553358208955,
+        "compute_before_ms": 4501.0815,
+        "compute_after_ms": 4235.3265,
+        "isolated_change_savings_ms": [
+          0.0,
+          98.88719776119403,
+          98.88719776119403,
+          98.88719776119403
+        ]
+      },
+      {
+        "index": 514,
+        "before": 512,
+        "after": 1024,
+        "transfers": [
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 6556.0,
+            "end_ms": 6821.848369402985,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 1539.9098694029851,
+        "compute_before_ms": 5169.434,
+        "compute_after_ms": 4903.679,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          266.60503358208956,
+          266.60503358208956
+        ]
+      },
+      {
+        "index": 515,
+        "before": 512,
+        "after": 1024,
+        "transfers": [
+          {
+            "path": "ssd_to_device",
+            "request": "3",
+            "mode": "prefetch",
+            "start_ms": 10867.0,
+            "end_ms": 11132.848369402986,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 2132.588869402985,
+        "compute_before_ms": 5223.958,
+        "compute_after_ms": 4958.203,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          0.0,
+          266.60503358208956
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        1024,
+        1024,
+        1024,
+        1024
+      ]
+    ],
+    "entry_gap_ms": 14.226664179104477
+  },
+  {
+    "factor": 12,
+    "source": "062126-row-4.json",
+    "offset": 392,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      4561.0,
+      7084.0,
+      11604.0
+    ],
+    "lengths": [
+      4416,
+      8192,
+      8960,
+      9088
+    ],
+    "local": [
+      1792,
+      1792,
+      1792,
+      1792
+    ],
+    "entry": [
+      1792,
+      1792,
+      2240,
+      2240
+    ],
+    "serial_local": [
+      1792,
+      1792,
+      1792,
+      1792
+    ],
+    "serial_entry": [
+      1792,
+      1792,
+      1792,
+      1792
+    ],
+    "switches": [
+      {
+        "index": 394,
+        "before": 1792,
+        "after": 2240,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7084.0,
+            "end_ms": 7084.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7084.841875,
+            "end_ms": 7085.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7085.68375,
+            "end_ms": 7086.525625,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7086.525625,
+            "end_ms": 7087.3675,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7087.3675,
+            "end_ms": 7088.209375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7088.209375,
+            "end_ms": 7089.05125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7089.05125,
+            "end_ms": 7089.893125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7089.893125,
+            "end_ms": 7379.909527985074,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 955.6305335820896,
+        "compute_before_ms": 3895.583,
+        "compute_after_ms": 3678.919125,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          217.51390858208956,
+          217.51390858208956
+        ]
+      },
+      {
+        "index": 395,
+        "before": 1792,
+        "after": 2240,
+        "transfers": [
+          {
+            "path": "ssd_to_device",
+            "request": "3",
+            "mode": "prefetch",
+            "start_ms": 11604.0,
+            "end_ms": 11894.016402985075,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 114.54965858208955,
+        "compute_before_ms": 3981.7725,
+        "compute_after_ms": 3733.443125,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          0.0,
+          249.17940858208956
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        1792,
+        1792,
+        2240,
+        2240
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 12,
+    "source": "062126-row-4.json",
+    "offset": 396,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      11112.0,
+      13370.0,
+      18200.0
+    ],
+    "lengths": [
+      5184,
+      5376,
+      8768,
+      9792
+    ],
+    "local": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "entry": [
+      768,
+      768,
+      896,
+      768
+    ],
+    "serial_local": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "serial_entry": [
+      768,
+      768,
+      768,
+      768
+    ],
+    "switches": [
+      {
+        "index": 398,
+        "before": 768,
+        "after": 896,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13370.0,
+            "end_ms": 13370.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13370.841875,
+            "end_ms": 13371.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 13371.68375,
+            "end_ms": 13661.700152985075,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 213.14303358208954,
+        "compute_before_ms": 4338.975,
+        "compute_after_ms": 4258.0485,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          3.2194141791044775,
+          0.0
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        768,
+        768,
+        896,
+        768
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 12,
+    "source": "062126-row-6.json",
+    "offset": 512,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      3588.0,
+      6556.0,
+      10867.0
+    ],
+    "lengths": [
+      7360,
+      8832,
+      10048,
+      10176
+    ],
+    "local": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "entry": [
+      512,
+      1024,
+      1024,
+      1024
+    ],
+    "serial_local": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "serial_entry": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "switches": [
+      {
+        "index": 513,
+        "before": 512,
+        "after": 1024,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3588.0,
+            "end_ms": 3588.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3588.841875,
+            "end_ms": 3589.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3589.68375,
+            "end_ms": 3590.525625,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3590.525625,
+            "end_ms": 3591.3675,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3591.3675,
+            "end_ms": 3592.209375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3592.209375,
+            "end_ms": 3593.05125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3593.05125,
+            "end_ms": 3593.893125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3593.893125,
+            "end_ms": 3594.735,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3594.735,
+            "end_ms": 3884.7514029850745,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 104.86553358208955,
+        "compute_before_ms": 4501.0815,
+        "compute_after_ms": 4235.3265,
+        "isolated_change_savings_ms": [
+          0.0,
+          74.71916417910448,
+          74.71916417910448,
+          74.71916417910448
+        ]
+      },
+      {
+        "index": 514,
+        "before": 512,
+        "after": 1024,
+        "transfers": [
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 6556.0,
+            "end_ms": 6846.016402985075,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 1564.0779029850746,
+        "compute_before_ms": 5169.434,
+        "compute_after_ms": 4903.679,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          266.60503358208956,
+          266.60503358208956
+        ]
+      },
+      {
+        "index": 515,
+        "before": 512,
+        "after": 1024,
+        "transfers": [
+          {
+            "path": "ssd_to_device",
+            "request": "3",
+            "mode": "prefetch",
+            "start_ms": 10867.0,
+            "end_ms": 11157.016402985075,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 2156.7569029850747,
+        "compute_before_ms": 5223.958,
+        "compute_after_ms": 4958.203,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          0.0,
+          266.60503358208956
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        512,
+        1024,
+        1024,
+        1024
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 13,
+    "source": "062126-row-4.json",
+    "offset": 392,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      4561.0,
+      7084.0,
+      11604.0
+    ],
+    "lengths": [
+      4416,
+      8192,
+      8960,
+      9088
+    ],
+    "local": [
+      1792,
+      1792,
+      1792,
+      1792
+    ],
+    "entry": [
+      1792,
+      1792,
+      2240,
+      2240
+    ],
+    "serial_local": [
+      1792,
+      1792,
+      1792,
+      1792
+    ],
+    "serial_entry": [
+      1792,
+      1792,
+      1792,
+      1792
+    ],
+    "switches": [
+      {
+        "index": 394,
+        "before": 1792,
+        "after": 2240,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7084.0,
+            "end_ms": 7084.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7084.841875,
+            "end_ms": 7085.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7085.68375,
+            "end_ms": 7086.525625,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7086.525625,
+            "end_ms": 7087.3675,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7087.3675,
+            "end_ms": 7088.209375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7088.209375,
+            "end_ms": 7089.05125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7089.05125,
+            "end_ms": 7089.893125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7089.893125,
+            "end_ms": 7404.077561567165,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 955.6305335820896,
+        "compute_before_ms": 3895.583,
+        "compute_after_ms": 3678.919125,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          217.51390858208956,
+          217.51390858208956
+        ]
+      },
+      {
+        "index": 395,
+        "before": 1792,
+        "after": 2240,
+        "transfers": [
+          {
+            "path": "ssd_to_device",
+            "request": "3",
+            "mode": "prefetch",
+            "start_ms": 11604.0,
+            "end_ms": 11918.184436567164,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 114.54965858208955,
+        "compute_before_ms": 3981.7725,
+        "compute_after_ms": 3733.443125,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          0.0,
+          249.17940858208956
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        1792,
+        1792,
+        2240,
+        2240
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 13,
+    "source": "062126-row-6.json",
+    "offset": 512,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      3588.0,
+      6556.0,
+      10867.0
+    ],
+    "lengths": [
+      7360,
+      8832,
+      10048,
+      10176
+    ],
+    "local": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "entry": [
+      512,
+      1024,
+      1024,
+      1024
+    ],
+    "serial_local": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "serial_entry": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "switches": [
+      {
+        "index": 513,
+        "before": 512,
+        "after": 1024,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3588.0,
+            "end_ms": 3588.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3588.841875,
+            "end_ms": 3589.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3589.68375,
+            "end_ms": 3590.525625,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3590.525625,
+            "end_ms": 3591.3675,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3591.3675,
+            "end_ms": 3592.209375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3592.209375,
+            "end_ms": 3593.05125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3593.05125,
+            "end_ms": 3593.893125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3593.893125,
+            "end_ms": 3594.735,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3594.735,
+            "end_ms": 3908.919436567164,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 104.86553358208955,
+        "compute_before_ms": 4501.0815,
+        "compute_after_ms": 4235.3265,
+        "isolated_change_savings_ms": [
+          0.0,
+          50.551130597014925,
+          50.551130597014925,
+          50.551130597014925
+        ]
+      },
+      {
+        "index": 514,
+        "before": 512,
+        "after": 1024,
+        "transfers": [
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 6556.0,
+            "end_ms": 6870.184436567164,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 1588.245936567164,
+        "compute_before_ms": 5169.434,
+        "compute_after_ms": 4903.679,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          266.60503358208956,
+          266.60503358208956
+        ]
+      },
+      {
+        "index": 515,
+        "before": 512,
+        "after": 1024,
+        "transfers": [
+          {
+            "path": "ssd_to_device",
+            "request": "3",
+            "mode": "prefetch",
+            "start_ms": 10867.0,
+            "end_ms": 11181.184436567164,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 2180.924936567164,
+        "compute_before_ms": 5223.958,
+        "compute_after_ms": 4958.203,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          0.0,
+          266.60503358208956
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        512,
+        1024,
+        1024,
+        1024
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 14,
+    "source": "062126-row-4.json",
+    "offset": 392,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      4561.0,
+      7084.0,
+      11604.0
+    ],
+    "lengths": [
+      4416,
+      8192,
+      8960,
+      9088
+    ],
+    "local": [
+      1792,
+      1792,
+      1792,
+      1792
+    ],
+    "entry": [
+      1792,
+      1792,
+      2240,
+      2240
+    ],
+    "serial_local": [
+      1792,
+      1792,
+      1792,
+      1792
+    ],
+    "serial_entry": [
+      1792,
+      1792,
+      1792,
+      1792
+    ],
+    "switches": [
+      {
+        "index": 394,
+        "before": 1792,
+        "after": 2240,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7084.0,
+            "end_ms": 7084.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7084.841875,
+            "end_ms": 7085.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7085.68375,
+            "end_ms": 7086.525625,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7086.525625,
+            "end_ms": 7087.3675,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7087.3675,
+            "end_ms": 7088.209375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7088.209375,
+            "end_ms": 7089.05125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7089.05125,
+            "end_ms": 7089.893125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7089.893125,
+            "end_ms": 7428.245595149254,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 955.6305335820896,
+        "compute_before_ms": 3895.583,
+        "compute_after_ms": 3678.919125,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          217.51390858208956,
+          217.51390858208956
+        ]
+      },
+      {
+        "index": 395,
+        "before": 1792,
+        "after": 2240,
+        "transfers": [
+          {
+            "path": "ssd_to_device",
+            "request": "3",
+            "mode": "prefetch",
+            "start_ms": 11604.0,
+            "end_ms": 11942.352470149253,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 114.54965858208955,
+        "compute_before_ms": 3981.7725,
+        "compute_after_ms": 3733.443125,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          0.0,
+          236.99738059701494
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        1792,
+        1792,
+        2240,
+        2240
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 14,
+    "source": "062126-row-6.json",
+    "offset": 512,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      3588.0,
+      6556.0,
+      10867.0
+    ],
+    "lengths": [
+      7360,
+      8832,
+      10048,
+      10176
+    ],
+    "local": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "entry": [
+      512,
+      1024,
+      1024,
+      1024
+    ],
+    "serial_local": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "serial_entry": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "switches": [
+      {
+        "index": 513,
+        "before": 512,
+        "after": 1024,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3588.0,
+            "end_ms": 3588.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3588.841875,
+            "end_ms": 3589.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3589.68375,
+            "end_ms": 3590.525625,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3590.525625,
+            "end_ms": 3591.3675,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3591.3675,
+            "end_ms": 3592.209375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3592.209375,
+            "end_ms": 3593.05125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3593.05125,
+            "end_ms": 3593.893125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3593.893125,
+            "end_ms": 3594.735,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3594.735,
+            "end_ms": 3933.087470149254,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 104.86553358208955,
+        "compute_before_ms": 4501.0815,
+        "compute_after_ms": 4235.3265,
+        "isolated_change_savings_ms": [
+          0.0,
+          26.383097014925372,
+          26.383097014925372,
+          26.383097014925372
+        ]
+      },
+      {
+        "index": 514,
+        "before": 512,
+        "after": 1024,
+        "transfers": [
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 6556.0,
+            "end_ms": 6894.352470149253,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 1612.4139701492538,
+        "compute_before_ms": 5169.434,
+        "compute_after_ms": 4903.679,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          266.60503358208956,
+          266.60503358208956
+        ]
+      },
+      {
+        "index": 515,
+        "before": 512,
+        "after": 1024,
+        "transfers": [
+          {
+            "path": "ssd_to_device",
+            "request": "3",
+            "mode": "prefetch",
+            "start_ms": 10867.0,
+            "end_ms": 11205.352470149253,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 2205.0929701492537,
+        "compute_before_ms": 5223.958,
+        "compute_after_ms": 4958.203,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          0.0,
+          266.60503358208956
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        512,
+        1024,
+        1024,
+        1024
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 15,
+    "source": "062126-row-4.json",
+    "offset": 392,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      4561.0,
+      7084.0,
+      11604.0
+    ],
+    "lengths": [
+      4416,
+      8192,
+      8960,
+      9088
+    ],
+    "local": [
+      1792,
+      1792,
+      1792,
+      1792
+    ],
+    "entry": [
+      1792,
+      1792,
+      2240,
+      2240
+    ],
+    "serial_local": [
+      1792,
+      1792,
+      1792,
+      1792
+    ],
+    "serial_entry": [
+      1792,
+      1792,
+      1792,
+      1792
+    ],
+    "switches": [
+      {
+        "index": 394,
+        "before": 1792,
+        "after": 2240,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7084.0,
+            "end_ms": 7084.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7084.841875,
+            "end_ms": 7085.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7085.68375,
+            "end_ms": 7086.525625,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7086.525625,
+            "end_ms": 7087.3675,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7087.3675,
+            "end_ms": 7088.209375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7088.209375,
+            "end_ms": 7089.05125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7089.05125,
+            "end_ms": 7089.893125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7089.893125,
+            "end_ms": 7452.413628731343,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 955.6305335820896,
+        "compute_before_ms": 3895.583,
+        "compute_after_ms": 3678.919125,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          217.51390858208956,
+          217.51390858208956
+        ]
+      },
+      {
+        "index": 395,
+        "before": 1792,
+        "after": 2240,
+        "transfers": [
+          {
+            "path": "ssd_to_device",
+            "request": "3",
+            "mode": "prefetch",
+            "start_ms": 11604.0,
+            "end_ms": 11966.520503731343,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 114.54965858208955,
+        "compute_before_ms": 3981.7725,
+        "compute_after_ms": 3733.443125,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          0.0,
+          212.82934701492536
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        1792,
+        1792,
+        2240,
+        2240
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 15,
+    "source": "062126-row-6.json",
+    "offset": 512,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      3588.0,
+      6556.0,
+      10867.0
+    ],
+    "lengths": [
+      7360,
+      8832,
+      10048,
+      10176
+    ],
+    "local": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "entry": [
+      512,
+      1024,
+      1024,
+      1024
+    ],
+    "serial_local": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "serial_entry": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "switches": [
+      {
+        "index": 513,
+        "before": 512,
+        "after": 1024,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3588.0,
+            "end_ms": 3588.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3588.841875,
+            "end_ms": 3589.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3589.68375,
+            "end_ms": 3590.525625,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3590.525625,
+            "end_ms": 3591.3675,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3591.3675,
+            "end_ms": 3592.209375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3592.209375,
+            "end_ms": 3593.05125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3593.05125,
+            "end_ms": 3593.893125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3593.893125,
+            "end_ms": 3594.735,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "1",
+            "mode": "prefetch",
+            "start_ms": 3594.735,
+            "end_ms": 3957.255503731343,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 104.86553358208955,
+        "compute_before_ms": 4501.0815,
+        "compute_after_ms": 4235.3265,
+        "isolated_change_savings_ms": [
+          0.0,
+          2.215063432835821,
+          2.215063432835821,
+          2.215063432835821
+        ]
+      },
+      {
+        "index": 514,
+        "before": 512,
+        "after": 1024,
+        "transfers": [
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 6556.0,
+            "end_ms": 6918.5205037313435,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 1636.5820037313433,
+        "compute_before_ms": 5169.434,
+        "compute_after_ms": 4903.679,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          266.60503358208956,
+          266.60503358208956
+        ]
+      },
+      {
+        "index": 515,
+        "before": 512,
+        "after": 1024,
+        "transfers": [
+          {
+            "path": "ssd_to_device",
+            "request": "3",
+            "mode": "prefetch",
+            "start_ms": 10867.0,
+            "end_ms": 11229.520503731343,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 2229.2610037313434,
+        "compute_before_ms": 5223.958,
+        "compute_after_ms": 4958.203,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          0.0,
+          266.60503358208956
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        512,
+        1024,
+        1024,
+        1024
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 16,
+    "source": "062126-row-4.json",
+    "offset": 392,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      4561.0,
+      7084.0,
+      11604.0
+    ],
+    "lengths": [
+      4416,
+      8192,
+      8960,
+      9088
+    ],
+    "local": [
+      1792,
+      1792,
+      1792,
+      1792
+    ],
+    "entry": [
+      1792,
+      1792,
+      2240,
+      1792
+    ],
+    "serial_local": [
+      1792,
+      1792,
+      1792,
+      1792
+    ],
+    "serial_entry": [
+      1792,
+      1792,
+      1792,
+      1792
+    ],
+    "switches": [
+      {
+        "index": 394,
+        "before": 1792,
+        "after": 2240,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7084.0,
+            "end_ms": 7084.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7084.841875,
+            "end_ms": 7085.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7085.68375,
+            "end_ms": 7086.525625,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7086.525625,
+            "end_ms": 7087.3675,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7087.3675,
+            "end_ms": 7088.209375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7088.209375,
+            "end_ms": 7089.05125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7089.05125,
+            "end_ms": 7089.893125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 7089.893125,
+            "end_ms": 7476.581662313432,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 955.6305335820896,
+        "compute_before_ms": 3895.583,
+        "compute_after_ms": 3678.919125,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          217.51390858208956,
+          217.51390858208956
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        1792,
+        1792,
+        2240,
+        1792
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  },
+  {
+    "factor": 16,
+    "source": "062126-row-6.json",
+    "offset": 512,
+    "scope": "accepted_extrapolated_suffix",
+    "arrivals_ms": [
+      0.0,
+      3588.0,
+      6556.0,
+      10867.0
+    ],
+    "lengths": [
+      7360,
+      8832,
+      10048,
+      10176
+    ],
+    "local": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "entry": [
+      512,
+      512,
+      1024,
+      1024
+    ],
+    "serial_local": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "serial_entry": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "switches": [
+      {
+        "index": 514,
+        "before": 512,
+        "after": 1024,
+        "transfers": [
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 6556.0,
+            "end_ms": 6556.841875,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 6556.841875,
+            "end_ms": 6557.68375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 6557.68375,
+            "end_ms": 6558.525625,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 6558.525625,
+            "end_ms": 6559.3675,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 6559.3675,
+            "end_ms": 6560.209375,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 6560.209375,
+            "end_ms": 6561.05125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 6561.05125,
+            "end_ms": 6561.893125,
+            "bytes": 2097152
+          },
+          {
+            "path": "ram_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 6561.893125,
+            "end_ms": 6562.735,
+            "bytes": 2097152
+          },
+          {
+            "path": "ssd_to_device",
+            "request": "2",
+            "mode": "prefetch",
+            "start_ms": 6562.735,
+            "end_ms": 6949.4235373134325,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 1638.797067164179,
+        "compute_before_ms": 5169.434,
+        "compute_after_ms": 4903.679,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          266.60503358208956,
+          266.60503358208956
+        ]
+      },
+      {
+        "index": 515,
+        "before": 512,
+        "after": 1024,
+        "transfers": [
+          {
+            "path": "ssd_to_device",
+            "request": "3",
+            "mode": "prefetch",
+            "start_ms": 10867.0,
+            "end_ms": 11253.688537313434,
+            "bytes": 51511296
+          }
+        ],
+        "entry_wait_ms": 2231.4760671641793,
+        "compute_before_ms": 5223.958,
+        "compute_after_ms": 4958.203,
+        "isolated_change_savings_ms": [
+          0.0,
+          0.0,
+          0.0,
+          266.60503358208956
+        ]
+      }
+    ],
+    "enumerated": 81,
+    "optimal": [
+      [
+        512,
+        512,
+        1024,
+        1024
+      ]
+    ],
+    "entry_gap_ms": 0.0
+  }
+]
